@@ -1,0 +1,115 @@
+name: timeless_ai
+description: AI-powered creative studio for image, video, music generation and chat.
+publish_to: "none"
+version: 3.0.2+403
+
+environment:
+  sdk: ">=3.2.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Supabase
+  supabase_flutter: ^2.3.0
+
+  # State Management
+  provider: ^6.1.1
+
+  # UI Components
+  cupertino_icons: ^1.0.6
+  phosphor_flutter: ^2.1.0
+  flutter_svg: ^2.0.9
+  cached_network_image: ^3.3.1
+  flutter_cache_manager: ^3.3.2
+  shimmer: ^3.0.0
+  flutter_markdown: ^0.7.7+1
+
+  # Networking
+  http: ^1.2.0
+  web_socket_channel: ^3.0.0
+
+  # Navigation
+  go_router: ^17.0.1
+
+  # Forms & Validation
+  flutter_form_builder: ^10.2.0
+  form_builder_validators: ^11.2.0
+
+  # Media
+  video_player: ^2.8.2
+  audioplayers: ^6.5.1
+  image_picker: ^1.0.7
+  file_picker: ^10.3.8
+  camera: ^0.11.0+2
+  record: ^6.2.0
+
+  # Storage
+  shared_preferences: ^2.2.2
+  path_provider: ^2.1.2
+
+  # Utilities
+  intl: ^0.20.2
+  url_launcher: ^6.2.4
+  share_plus: ^12.0.1
+  crypto: ^3.0.3
+
+  # Voice Input/Output
+  speech_to_text: ^7.0.0
+  permission_handler: ^11.3.1
+  flutter_tts: ^4.2.0
+
+  # In-App Purchases (uses Google Play Billing Library 8.x)
+  in_app_purchase: ^3.2.3
+  in_app_purchase_storekit: ^0.4.0
+  in_app_purchase_android: ^0.4.0+8
+
+  # Analytics & Attribution
+  tiktok_events_sdk: ^1.0.9
+  facebook_app_events: ^0.24.0
+  in_app_review: ^2.0.11
+
+  # OAuth - Native Sign-In
+  google_sign_in: ^6.2.1
+  sign_in_with_apple: ^6.1.1
+
+  # Firebase
+  firebase_core: ^3.9.0
+  firebase_auth: ^5.4.1
+  firebase_messaging: ^15.2.0
+
+  # Local Notifications (for foreground display)
+  flutter_local_notifications: ^18.0.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  flutter_launcher_icons: ^0.14.3
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/icons/app_icon.png"
+  remove_alpha_ios: true
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+    - assets/images/wizard/
+    - assets/images/onboarding/
+    - assets/icons/
+    - assets/logos/
+
+  # fonts:
+  #   - family: Inter
+  #     fonts:
+  #       - asset: assets/fonts/Inter-Regular.ttf
+  #       - asset: assets/fonts/Inter-Medium.ttf
+  #         weight: 500
+  #       - asset: assets/fonts/Inter-SemiBold.ttf
+  #         weight: 600
+  #       - asset: assets/fonts/Inter-Bold.ttf
+  #         weight: 700
